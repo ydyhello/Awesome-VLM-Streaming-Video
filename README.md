@@ -57,6 +57,9 @@
 ## 📋 Technical Report
 |Date|Title|Paper|Code|Demo|Comment|
 |:---:|:---:|:---:|:---:|:---:|:---:|
+|2026.11|AURA 2.0|[[pdf]](https://arxiv.org/pdf/2611.17048v1)|[[GitHub]](https://github.com/aurateam2026/Aura2.0) ![](https://img.shields.io/github/stars/aurateam2026/Aura2.0.svg?style=social)|[[html]](https://aurateam2026.github.io/Aura-2.0/)|AURA upgrade with Model-Initiated Conversation, Stream-Aware Tool Calling, and Interactive Visual Grounding|
+|2026.11|Higgs Realtime Duplex|[[html]](https://www.boson.ai/blog/higgs-realtime-duplex)|-|-|45B MoE front model for full-duplex omnimodal interaction|
+|2026.11|MOSS-Live|[[html]](https://www.moss.cn/en/models/moss-live)|-|-|Full-duplex real-time interaction system|
 |2026.09|Realtime-Venus: A Full-Duplex Interaction System with Asynchronous Delegation|[[pdf]](https://arxiv.org/pdf/2609.13814)|[[GitHub]](https://github.com/inclusionAI/Realtime-Venus) ![](https://img.shields.io/github/stars/inclusionAI/Realtime-Venus.svg?style=social)|[[html]](https://realtime-venus.github.io/)|Full-duplex Interaction System; Asynchronous Delegation|
 |2026.09|Qwen3.8-Omni-Flash-Realtime|[[pdf]](https://arxiv.org/pdf/2609.25611)|[[GitHub]](https://github.com/QwenLM/Qwen-Live-Harness) ![](https://img.shields.io/github/stars/QwenLM/Qwen-Live-Harness.svg?style=social)|[[html]](https://qwen.ai/blog?id=qwen3.8-omni-flash)|Omni Senses and Agentic Delivery; Live Harness|
 |2026.09|Omni Interaction Agent Technical Report|[[pdf]](https://arxiv.org/pdf/2609.08977)|[[GitHub]](https://github.com/Omni-Interaction-Gander/Omni-Interaction-Agent) ![](https://img.shields.io/github/stars/Omni-Interaction-Gander/Omni-Interaction-Agent.svg?style=social)|[[demo]](https://omni-interaction-gander.github.io/Omni-Interaction-Agent/)|Multimodal Duplex Interaction Agent|
