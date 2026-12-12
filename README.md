@@ -57,6 +57,8 @@
 ## 📋 Technical Report
 |Date|Title|Paper|Code|Demo|Comment|
 |:---:|:---:|:---:|:---:|:---:|:---:|
+|2026.12|Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation|[[pdf]](https://arxiv.org/pdf/2612.02084v1)|[[GitHub]](https://github.com/InternLM/Sage-Interaction) ![](https://img.shields.io/github/stars/InternLM/Sage-Interaction.svg?style=social)|[[html]](https://internlm.github.io/Sage-Interaction/)|Omni interaction model built on MiniCPM-o 4.5 with agentic task delegation|
+|2026.11|StreamDLM: Streaming Video Understanding with Diffusion Large Language Model|[[pdf]](https://arxiv.org/pdf/2611.38688)|-|[[html]](https://streamdlm.github.io/)|First block-diffusion vision-language model for streaming video understanding|
 |2026.11|AURA 2.0|[[pdf]](https://arxiv.org/pdf/2611.17048v1)|[[GitHub]](https://github.com/aurateam2026/Aura2.0) ![](https://img.shields.io/github/stars/aurateam2026/Aura2.0.svg?style=social)|[[html]](https://aurateam2026.github.io/Aura-2.0/)|AURA upgrade with Model-Initiated Conversation, Stream-Aware Tool Calling, and Interactive Visual Grounding|
 |2026.11|Higgs Realtime Duplex|[[html]](https://www.boson.ai/blog/higgs-realtime-duplex)|-|-|45B MoE front model for full-duplex omnimodal interaction|
 |2026.11|MOSS-Live|[[html]](https://www.moss.cn/en/models/moss-live)|-|-|Full-duplex real-time interaction system|
@@ -97,6 +99,7 @@
 
 |Date|Title|Paper|Code|Comment|
 |:---:|:---:|:---:|:---:|:---:|
+|2026.12|StreamScribe: Streaming Audio-Visual Dense Video Captioning for Long Videos|[[pdf]](https://arxiv.org/pdf/2612.10902)|[[GitHub]](https://github.com/wyclike/StreamScribe) ![](https://img.shields.io/github/stars/wyclike/StreamScribe.svg?style=social)|Streaming Audio-Visual Dense Video Captioning for Long Videos|
 |2026.11|ALIVE: Making Streaming Video Models Interactive|[[pdf]](https://arxiv.org/pdf/2611.21366)|[[GitHub]](https://github.com/lijinzhao30/ALIVE) ![](https://img.shields.io/github/stars/lijinzhao30/ALIVE.svg?style=social) [[html]](https://lijinzhao30.github.io/ALIVE/)|Contrastive SFT and reinforcement learning with Behavior-Aligned Credit Assignment (BACA)|
 |2026.10|OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction|[[pdf]](https://arxiv.org/pdf/2610.01762v1)|[[html]](https://mcg-nju.github.io/OneStreamer)|Proactive Hierarchical Caption Memory with \</Observe\>/\</Summary\>; \</Silence\>/\</Standby\>/\</Response\> control tokens; OneStreamer-1M|
 |2026.06|Harnessing Streaming Video in the Wild|[[pdf]](https://arxiv.org/pdf/2606.08615v1)| - |Training Objective Targeting </silence> </response> |
