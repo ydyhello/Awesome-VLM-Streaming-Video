@@ -99,6 +99,7 @@
 
 |Date|Title|Paper|Code|Comment|
 |:---:|:---:|:---:|:---:|:---:|
+| 2026.12 | StreamMind: Dynamic Streaming Cognition for Online Video Understanding | [[pdf]](https://openreview.net/pdf?id=bXFMwP5xIt) | - | GoP-Boundary Reasoning then `<RESPONSE>` / `<SILENT>` Decision Token via Unified Next-Token Prediction |
 |2026.12|StreamScribe: Streaming Audio-Visual Dense Video Captioning for Long Videos|[[pdf]](https://arxiv.org/pdf/2612.10902)|[[GitHub]](https://github.com/wyclike/StreamScribe) ![](https://img.shields.io/github/stars/wyclike/StreamScribe.svg?style=social)|Streaming Audio-Visual Dense Video Captioning for Long Videos|
 |2026.11|ALIVE: Making Streaming Video Models Interactive|[[pdf]](https://arxiv.org/pdf/2611.21366)|[[GitHub]](https://github.com/lijinzhao30/ALIVE) ![](https://img.shields.io/github/stars/lijinzhao30/ALIVE.svg?style=social) [[html]](https://lijinzhao30.github.io/ALIVE/)|Contrastive SFT and reinforcement learning with Behavior-Aligned Credit Assignment (BACA)|
 |2026.10|OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction|[[pdf]](https://arxiv.org/pdf/2610.01762v1)|[[html]](https://mcg-nju.github.io/OneStreamer)|Proactive Hierarchical Caption Memory with \</Observe\>/\</Summary\>; \</Silence\>/\</Standby\>/\</Response\> control tokens; OneStreamer-1M|
@@ -241,6 +242,7 @@
 
 |Date|Title|Paper|Code|Comment|
 |:---:|:---:|:---:|:---:|:---:|
+| 2026.12 | StreamMind: Dynamic Streaming Cognition for Online Video Understanding | [[pdf]](https://openreview.net/pdf?id=bXFMwP5xIt) | - | Brain-Eye Synergy Memory: Per-GoP Slot of I-Frame Visual Tokens (Eye) + Reasoning Trace (Brain) Replacing P-Frames; FIFO Eviction |
 |2026.08|Dynamic Hub-and-Spoke Memory for Streaming Video Understanding|[[pdf]](https://arxiv.org/pdf/2608.30294)|-|Typed Textual Observations Store Distant History in Entity Hubs and Evidence Spokes; Recent Frames Remain Visual Tokens|
 |2026.07|FOLIO: Focused Semantic Memory for Streaming Video Understanding|[[pdf]](https://arxiv.org/pdf/2607.13298)|-|Training-Free Focus-Aware Writing with Short-Term Visual Buffer, Entity-Centered Semantic Memory & Evidence Cache |
 |2026.04|StreamMeCo: Long-Term Agent Memory Compression for Efficient Streaming Video Understanding|[[pdf]](https://arxiv.org/pdf/2604.09000)|[[GitHub]](https://github.com/Celina-love-sweet/StreamMeCo) ![](https://img.shields.io/github/stars/Celina-love-sweet/StreamMeCo.svg?style=social)|Connectivity-Aware Compression of Text/Face/Voice Memory Graph Nodes with Time-Decay Retrieval |
@@ -358,6 +360,7 @@
 
 |Date|Title|Paper|Code|Comment|
 |:---:|:---:|:---:|:---:|:---:|
+| 2026.12 | StreamMind: Dynamic Streaming Cognition for Online Video Understanding | [[pdf]](https://openreview.net/pdf?id=bXFMwP5xIt) | - | GoP-Aligned Dynamic Thinking over Codec Groups of Pictures as Content-Adaptive Units; Reasoning Traces Reused as Memory |
 |2026.10|SyncPro: Synchronous Reasoning and Responding for Proactive Streaming Video Understanding|[[pdf]](https://arxiv.org/pdf/2610.32132)|[[GitHub]](https://github.com/Eureka-Maggie/SyncPro) ![](https://img.shields.io/github/stars/Eureka-Maggie/SyncPro.svg?style=social)|Synchronous Inner / Response Streams with Separate LoRA Routes, Shared Causal History & Parallel Decoding; Branch States Merged at Micro-Turn Boundaries|
 |2026.09|Omni-Streaming Thinking|[[pdf]](https://arxiv.org/pdf/2609.15128)|-|Evidence / Forecast / Claim State with Pending Verification Intervals; Separate Audio-Visual Evidence, Contradiction Refutation & Answer Gating|
 |2026.09|Watch-Think-Interact: Bootstrapping Long-Horizon Multi-Turn Streaming Video Reasoning with Reinforcement Learning|[[pdf]](https://arxiv.org/pdf/2609.37035)|-|Closed-Loop Answer / Watch / Recall Reasoning with Time-Tagged Memory and Stream-GDPO for Long-Horizon Multi-Turn Interaction|
